@@ -1,2 +1,15 @@
-# deep
-Welcome to my digital space Building cool stuff with code &amp; creativity Exploring AI, tech &amp; online growth
+# 🚀 Deep
+
+Welcome to my digital space 🌐  
+
+## 🧠 About Me
+Building cool stuff with code & creativity  
+Exploring AI, tech & online growth  
+
+## 🔥 What I Do
+- 🤖 AI projects  
+- 💻 Tech experiments  
+- 📈 Online growth  
+
+## ⚡ Motto
+> Learn. Build. Earn. Repeat.
